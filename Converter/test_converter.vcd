@@ -1,0 +1,166 @@
+$date
+	Wed Dec  2 16:21:59 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module converter_tb $end
+$var wire 4 ! counter [3:0] $end
+$var wire 1 " Tx $end
+$var wire 1 # MISO $end
+$var reg 1 $ CLK $end
+$var reg 1 % CS $end
+$var reg 1 & MOSI $end
+$var reg 1 ' Rx $end
+$scope module dut $end
+$var wire 1 $ CLK $end
+$var wire 1 % CS $end
+$var wire 1 & MOSI $end
+$var wire 1 ' Rx $end
+$var reg 1 # MISO $end
+$var reg 1 " Tx $end
+$var reg 1 ( buffer $end
+$var reg 4 ) counter [3:0] $end
+$var reg 1 * start $end
+$var reg 1 + stop $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+1+
+0*
+b0 )
+0(
+0'
+0&
+1%
+0$
+x#
+x"
+b0 !
+$end
+#10000
+1$
+#20000
+0$
+#30000
+1$
+#40000
+0$
+#50000
+b1 !
+b1 )
+0"
+1(
+1$
+1&
+0%
+#60000
+0$
+#70000
+b10 !
+b10 )
+1"
+0(
+1$
+0&
+#80000
+0$
+#90000
+b11 !
+b11 )
+0"
+1(
+1$
+1&
+#100000
+0$
+#110000
+b100 !
+b100 )
+1"
+0(
+1$
+0&
+#120000
+0$
+#130000
+b101 !
+b101 )
+0"
+1(
+1$
+1&
+#140000
+0$
+#150000
+b110 !
+b110 )
+1"
+0(
+1$
+0&
+#160000
+0$
+#170000
+b111 !
+b111 )
+0"
+1(
+1$
+1&
+#180000
+0$
+#190000
+b1000 !
+b1000 )
+1"
+0(
+1$
+0&
+#200000
+0$
+#210000
+b1001 !
+b1001 )
+0"
+1$
+#220000
+0$
+#230000
+b0 !
+b0 )
+1"
+1$
+#240000
+0$
+#250000
+1$
+1%
+#260000
+0$
+#270000
+1$
+#280000
+0$
+#290000
+1$
+#300000
+0$
+#310000
+1$
+#320000
+0$
+#330000
+1$
+#340000
+0$
+#350000
+1$
