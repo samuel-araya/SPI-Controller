@@ -1,5 +1,5 @@
 module SPI_Converter(
-    input CLK,
+    input CLK, // synchronous clock from input controller
     input MOSI,
     output reg MISO,
     output reg Tx,
